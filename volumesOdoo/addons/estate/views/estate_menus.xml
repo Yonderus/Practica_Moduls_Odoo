@@ -1,0 +1,12 @@
+<odoo>
+    <menuitem id="menu_estate_root" name="Inmobiliaria"/>
+
+    <menuitem id="menu_estate_first_level"
+              name="Gestión"
+              parent="menu_estate_root"/>
+
+    <menuitem id="menu_estate_properties"
+              name="Propiedades"
+              parent="menu_estate_first_level"
+              action="action_estate_property"/>
+</odoo>
